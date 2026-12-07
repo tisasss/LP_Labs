@@ -1,0 +1,18 @@
+{
+  "variant": 6,
+  "group": 507,
+  "N": 27,
+  "Q": 0,
+  "Y": 26,
+  "seed": 10027,
+  "n_projects": 15,
+  "n_dependencies": 5,
+  "n_suppliers": 3,
+  "budget_mrub": 30.0,
+  "units": {
+    "cost": "млн ₽",
+    "profit": "млн ₽ (NPV)",
+    "budget": "млн ₽"
+  },
+  "description": "Выбор проектов при капитальном бюджете с зависимостями (0/1 рюкзак+)"
+}

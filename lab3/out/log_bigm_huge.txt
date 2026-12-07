@@ -1,0 +1,10 @@
+=== bigm_huge ===
+LP:   status=0 obj=-55.8750 time=0.001s
+MILP: status=0 obj=-55.0000 time=0.005s
+[integer]  max|x-round(x)|=0.000e+00  max|y-round(y)|=0.000e+00
+[budget]   Σ cost_i·x_i = 30.0000 ≤ 30.0
+[deps]     все 5 зависимостей выполнены
+[activate] x_i ≤ y_s выполнено
+[min_batch] партии поставщиков корректны
+[obj]      NumPy=-55.0000  solver=-55.0000  |Δ|=0.000e+00
+[result]   ДОПУСТИМО

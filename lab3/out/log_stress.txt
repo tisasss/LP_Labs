@@ -1,0 +1,4 @@
+=== stress ===
+LP:   status=2 obj=None time=0.000s
+MILP: status=2 obj=None time=0.000s
+MILP: The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)
