@@ -1,0 +1,6 @@
+scenario,status,objective,verify_ok
+base,Optimization terminated successfully. (HiGHS Status 7: Optimal),21.0,True
+no_edge,Optimization terminated successfully. (HiGHS Status 7: Optimal),22.0,True
+growth,Optimization terminated successfully. (HiGHS Status 7: Optimal),43.5,True
+stress,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible),,False
+greedy,heuristic,25.0,True

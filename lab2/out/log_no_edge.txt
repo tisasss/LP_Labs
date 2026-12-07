@@ -1,0 +1,7 @@
+=== Сценарий: no_edge ===
+status = 0 (Optimization terminated successfully. (HiGHS Status 7: Optimal))
+obj(solver) = 22.0000
+[balance] все supply и demand выполнены
+[bounds]  нижн.нарушено=0.000e+00; верхн.нарушено=0.000e+00
+[obj]     NumPy=22.0000 | solver=22.0000 | |Δ|=0.000e+00
+[result]  ДОПУСТИМО
